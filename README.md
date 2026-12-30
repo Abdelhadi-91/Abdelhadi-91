@@ -32,7 +32,7 @@ I build backends and connected devices. <strong>Open to internships and freelanc
 <p align="center">
 CIGO won <strong>3rd place in Algeria</strong> at a national Smart Cities competition (April 2026),<br>
 certified by the National School of City Engineers of Tlemcen.<br>
-I led our team of two, with <a href="https://github.com/buxymh">Houssem</a>, and built the backend and the recharge machine. <a href="https://github.com/Abdelhadi-91/CIGO-showcase">See the showcase</a>
+I led our team with <a href="https://github.com/buxymh">Houssem</a>, and built the backend and the recharge machine. <a href="https://github.com/Abdelhadi-91/CIGO-showcase">See the showcase</a>
 </p>
 
 <h3 align="center">Data science journey</h3>
