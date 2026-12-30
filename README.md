@@ -30,8 +30,9 @@ I build backends and connected devices. <strong>Open to internships and freelanc
 </picture>
 
 <p align="center">
-I led our team of two, with <a href="https://github.com/buxymh">Houssem</a>, to <strong>3rd place out of 15 projects</strong> at a national Smart Cities competition (April 2026).<br>
-I built CIGO's backend and its recharge machine. <a href="https://github.com/Abdelhadi-91/CIGO-showcase">See the showcase</a>
+CIGO won <strong>3rd place in Algeria</strong> at a national Smart Cities competition (April 2026),<br>
+certified by the National School of City Engineers of Tlemcen.<br>
+I led our team of two, with <a href="https://github.com/buxymh">Houssem</a>, and built the backend and the recharge machine. <a href="https://github.com/Abdelhadi-91/CIGO-showcase">See the showcase</a>
 </p>
 
 <h3 align="center">Data science journey</h3>
@@ -47,7 +48,7 @@ I'm learning machine learning right now. My small machine learning, AI and data 
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/skills-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/skills-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg">
-  <img src="assets/skills-light.svg" width="100%" alt="Backend: Node.js, Express, FastAPI, REST APIs. Database and data: SQL, PostgreSQL, Database design, pandas. IoT and embedded: ESP8266, Arduino, MQTT, Embedded systems. Languages: JavaScript, Python, Java, C, OOP. Front-end and design: HTML5, CSS, Responsive design, Photoshop, Graphic design. Tools: Git, GitHub">
+  <img src="assets/skills-light.svg" width="100%" alt="Backend: Node.js, Express, FastAPI, REST APIs. Database and data: SQL, PostgreSQL, Database design, pandas. IoT and embedded: ESP8266, Arduino, MQTT, Embedded systems. Languages: JavaScript, Python, Java, C, OOP. Front-end and design: HTML5, CSS, Responsive design, Graphic design. Tools: Git, GitHub">
 </picture>
 
 <h2 align="center">Certifications</h2>
