@@ -22,17 +22,10 @@ I build backends and connected devices. <strong>Open to internships and freelanc
 
 <h3 align="center">CIGO, a smart transport card</h3>
 
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/cigo-phone-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/cigo-phone-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cigo-dark.svg">
-  <img src="assets/cigo-light.svg" width="100%" alt="CIGO: a recharge machine with a screen, card reader and coin acceptor, a transport card, an RFID validator with an LCD and red and green lights, an HTTP server and an MQTT broker">
-</picture>
-
 <p align="center">
 CIGO won <strong>3rd place in Algeria</strong> at a national Smart Cities competition (April 2026),<br>
 certified by the National School of City Engineers of Tlemcen.<br>
-I led our team with <a href="https://github.com/buxymh">Houssem</a>, and built the backend and the recharge machine. <a href="https://github.com/Abdelhadi-91/CIGO-showcase">See the showcase</a>
+I led our team of two, with <a href="https://github.com/buxymh">Houssem</a>, and built the backend and the recharge machine. <a href="https://github.com/Abdelhadi-91/CIGO-showcase">See the showcase</a>
 </p>
 
 <h3 align="center">Data science journey</h3>
@@ -40,6 +33,16 @@ I led our team with <a href="https://github.com/buxymh">Houssem</a>, and built t
 <p align="center">
 I'm learning machine learning right now. My small machine learning, AI and data projects go into <a href="https://github.com/Abdelhadi-91/data-science-journey">data-science-journey</a>.
 </p>
+
+<h2 align="center">What I can build</h2>
+<p align="center"><em>Open to freelance work</em></p>
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/offers-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/offers-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/offers-dark.svg">
+  <img src="assets/offers-light.svg" width="100%" alt="What I can build for you. Web backend: The API and database behind your web tool. Desktop system: A small desktop system for your business. Hardware prototype: A device connected to your software.">
+</picture>
 
 <h2 align="center">Skills</h2>
 <p align="center"><em>The tools I really use, by category</em></p>
